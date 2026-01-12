@@ -1,0 +1,7 @@
+{
+  "name": "NutriCoach Pro",
+  "description": "A comprehensive mobile health application to track weight, analyze food via scanning, and chat with an AI NutriCoach.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
